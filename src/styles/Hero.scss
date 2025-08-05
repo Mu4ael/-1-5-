@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.hero {
+    width: 1440px;
+    height: 810px;
+    position: relative;
+    top: 100px;
+    left: 80px;
+    border-radius: 27px;
+}
+
+.card-container {
+    position: relative;
+    max-width: 1200px;
+    height: 640px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 40px;
+    overflow: hidden;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.header {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px 0 60px;
+}
+
+.left-icons {
+    position: relative;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+
+    &::after {
+        content: "JORDAN";
+        position: absolute;
+        top: 100%;
+        left: 0;
+        margin-top: 5px;
+        font-size: 12px;
+        font-weight: 700;
+        color: white;
+        letter-spacing: 2px;
+        user-select: none;
+        pointer-events: none;
+    }
+}
+
+.left-icons img {
+    width: 52px;
+    height: auto;
+}
+
+.right-icons {
+    display: flex;
+    gap: 44px;
+    align-items: center;
+}
+
+.right-icons img {
+    width: 27px;
+    height: 27px;
+}
+
+.nav {
+    display: flex;
+    gap: 50px;
+
+    a {
+        position: relative;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 14px;
+        text-decoration: none;
+        padding-bottom: 4px;
+
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            width: 0;
+            background-color: red;
+            transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+            width: 100%;
+        }
+    }
+}
+
+.hero-content {
+    position: absolute;
+    max-width: 600px;
+    color: #ffffff;
+    font-weight: 400;
+
+    .price {
+        position: relative;
+        left: 700px;
+        top: 240px;
+        display: flex;
+        align-items: center;
+        margin-top: 200px;
+
+        span {
+            font-size: 36px;
+            color: red;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        h1 {
+            font-size: 18px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin: 0;
+
+            strong {
+                font-weight: 700;
+            }
+        }
+
+        .exclusive {
+            background-color: red;
+            border-radius: 10px;
+            padding: 7px 5px;
+            margin-top: -60px;
+            margin-left: -40px;
+            font-size: 7px;
+            font-weight: 400;
+            color: #ffffff;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+    }
+}
+
+.inspiration {
+    position: relative;
+    left: 870px;
+    top: 300px;
+    line-height: 1.9;
+    white-space: pre-line;
+    color: #ffffff;
+
+    span {
+        position: absolute;
+        bottom: 65px;
+        font-size: 12px;
+        display: block;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 11px;
+    }
+}
+
+.buttons {
+    position: absolute;
+    display: flex;
+    gap: 20px;
+    left: 430px;
+    bottom: 30px;
+
+    button {
+        padding: 10px 20px;
+        font-size: 14px;
+        font-weight: 800;
+        cursor: pointer;
+        border: none;
+    }
+
+    .add {
+        background-color: #ffffff;
+        color: #000000;
+        width: 160px;
+        height: 42px;
+    }
+
+    .buy {
+        background-color: transparent;
+        color: #ffffff;
+        border: 2px solid #ffffff;
+        width: 142px;
+        height: 42px;
+    }
+}
+
+.colors {
+    margin-top: 200px;
+    margin-left: 50px;
+
+    p {
+        font-size: 12px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        color: #ffffff;
+        font-weight: 700;
+    }
+
+    .color-boxes {
+        display: flex;
+        gap: 20px;
+    }
+
+    .color-boxes img {
+        width: 80px;
+        height: 101px;
+        cursor: pointer;
+        object-fit: cover;
+    }
+}
+
+.navtoch {
+    position: absolute;
+    top: 50%;
+    right: 60px;
+    transform: translateY(-50%);
+    z-index: 20;
+
+    img {
+        width: 12px;
+    }
+}
